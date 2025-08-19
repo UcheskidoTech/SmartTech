@@ -1,0 +1,373 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+marquee{
+    background-color: black;
+    color: white;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background-color: rgb(245, 245, 245);
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    margin-left: 2rem;
+    font-weight: 500;
+}
+
+nav a:hover{
+    opacity: 10%;
+}
+
+article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* padding: 30px 10%; */
+}
+
+article h2{
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+article p{
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+article a{
+    padding: 15px 30px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    margin-bottom: 5rem;
+}
+
+article a:hover{
+    opacity: 75%;
+}
+
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    background-color: rgb(223, 223, 223);
+}
+
+.bbw{
+    flex: 1 1 200px;
+    text-align: center;
+    padding: 20px;
+}
+
+.i-watch{
+    margin-top: 5rem;
+    display: flex;
+    padding: 10px;
+    gap: 5%;
+}
+
+.i-watch img{
+    border-radius: 4rem;
+}
+
+.i-watch img:hover{
+    transform: scale(1.10);
+    transition: ease-in 0.5s;
+}
+
+.buy1{
+    text-align: center;
+}
+
+.buy1 a{
+    text-decoration: none;
+    color: blue;
+    font-size: 10px;
+}
+
+.buy1 h1{
+    border-radius: 30px;
+    background-color: white;
+    padding: 10px 15px;
+}
+
+.phone{
+    background-color: rgb(31, 7, 7);
+    padding: 60px 20px;
+    margin-top: 2rem;
+}
+.phone img{
+    border-radius: 5rem;
+}
+
+.phone h2{
+    margin-top: 7rem;
+    font-size: 2.5rem;
+    color: white;
+}
+
+.iPhone{
+    margin-top: 5rem;
+    display: flex;
+    padding: 10px;
+    gap: 5%;
+}
+
+.iPhone img{
+    border-radius: 4rem;
+}
+
+.iPhone img:hover{
+    transform: scale(1.10);
+    transition: ease-in 0.5s;
+}
+
+.phone video{
+    border-radius: 5rem;
+}
+
+.bn-iPhone{
+    margin-top: 2rem;
+}
+
+.bn-iPhone:hover{
+    opacity: 55%;
+}
+
+.ipad{
+    background-color: black;
+    margin-top: 2rem;
+}
+
+.ipad h2{
+    color: white;
+}
+
+.ipad p{
+    color: white;
+}
+
+.ipad a{
+    background-color: white;
+    color: black;
+}
+
+.pad{
+    margin-top: 5rem;
+    display: flex;
+    padding: 10px;
+    gap: 5%;
+}
+
+.pad img{
+    border-radius: 4rem;
+}
+
+.pad img:hover{
+    transform: scale(1.10);
+    transition: ease-in 0.5s;
+}
+
+.laptop{
+    background-color: rgb(210, 235, 245);
+    margin-top: 2rem;
+}
+
+.about-mac{
+    background-color: white;
+    width: 35.5%;
+    height: 55vh;
+}
+
+.about-mac p{
+    font-size: 16px;
+    width: 88%;
+    padding-left: 70px;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.mac{
+    display: flex;
+    padding: 10px;
+    gap: 1%;
+}
+
+.mac img{
+    border-radius: 4rem;
+}
+
+.mac2{
+    padding: 2%;
+}
+
+.mac img:hover{
+    transform: scale(1.10);
+    transition: ease-in 0.5s;
+}
+
+.laptop a{
+    margin-top: 3rem;
+}
+
+.airpods{
+    background-color: rgba(0, 0, 0, 0.795);
+    margin-top: 2rem;
+}
+
+.airpods h2{
+    color: white;
+    margin-top: 2rem;
+}
+
+.airpods p{
+    color: white;
+}
+
+.airpods video{
+    height:95vh;
+    width: 30%;
+}
+
+.airpod1{
+    margin-top: 5rem;
+    display: flex;
+    padding: 10px;
+    gap: 5%;
+}
+
+.airpod1 img{
+    border-radius: 4rem;
+}
+
+.airpod1 img:hover{
+    transform: scale(1.10);
+    transition: ease-in 0.5s;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}
+
+
+
+
+@media (max-width: 768px){
+    *{
+        flex-direction: column;
+        /* overflow-x: hidden; */
+    }
+
+    section{
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .article2 .i-watch{
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .i-watch img{
+        height: 50vh;
+        width: 90%;
+    }
+
+    .phone .iPhone{
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .phone img{
+        height: 50vh;
+        width: 85%;
+    }
+
+    .phone video{
+        height: 50vh;
+        width: 85%;
+    }
+
+    .ipad .pad{
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .pad img{
+        height: 50vh;
+        width: 85%;
+    }
+
+    .ipad video{
+        height: 50vh;
+        width: 85%;
+    }
+
+    .laptop video{
+        height: 50vh;
+        width: 86%;
+    }
+
+    .about-mac{
+        background-color: white;
+        width: 82.8%;
+        height: 50vh;
+    }
+
+    .about-mac p{
+        font-size: 16px;
+        width: 100%;
+        padding-left: 5px;
+        margin-top: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .mac img{
+        height: 50vh;
+        width: 85%;
+    }
+
+    .airpods video{
+        height: 50vh;
+        width: 86%;
+    }
+
+    .airpod1 img{
+        height: 50vh;
+        width: 85%;
+    }
+}
